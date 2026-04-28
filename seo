@@ -1,0 +1,9 @@
+mkdir seo-growth-toolkit
+cd seo-growth-toolkit
+git init
+echo "# SEO Growth Toolkit" > README.md
+git add .
+git commit -m "Initial commit - SEO Growth Toolkit"
+git branch -M main
+git remote add origin https://github.com/YOUR-USERNAME/seo-growth-toolkit.git
+git push -u origin main
